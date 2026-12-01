@@ -1,0 +1,7 @@
+dn: ou=Usuarios,dc=ignacio,dc=test
+objectClass: organizationalUnit
+ou: Usuarios
+
+dn: ou=Grupos,dc=ignacio,dc=test
+objectClass: organizationalUnit
+ou: Grupos

@@ -1,0 +1,5 @@
+dn: cn=webusers,ou=Grupos,dc=ignacio,dc=test
+objectClass: posixGroup
+cn: webusers
+gidNumber: 2000
+memberUid: jdoe
